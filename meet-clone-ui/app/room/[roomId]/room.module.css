@@ -1,0 +1,13 @@
+.container{
+height:100vh;
+display:flex;
+flex-direction:column;
+background:#202124;
+color:white;
+}
+
+.main{
+flex:1;
+display:flex;
+overflow:hidden;
+}

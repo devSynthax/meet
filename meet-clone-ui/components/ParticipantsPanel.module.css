@@ -1,0 +1,14 @@
+.panel {
+    width: 260px;
+    background: #303134;
+    padding: 15px;
+}
+
+.user {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    background: #3c4043;
+    padding: 8px;
+    border-radius: 6px;
+}

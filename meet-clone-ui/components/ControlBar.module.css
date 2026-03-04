@@ -1,0 +1,21 @@
+.bar {
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background: #303134;
+}
+
+.bar button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 20px;
+    background: #3c4043;
+    color: white;
+    cursor: pointer;
+}
+
+.bar button:hover {
+    background: #5f6368;
+}
